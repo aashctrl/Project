@@ -137,7 +137,7 @@ The Excel dashboard includes:
 
 ## License
 
-This project was completed as part of the Internship Studio program.  
+This project was built independently as part of my data analytics portfolio.  
 Dataset sourced from [Kaggle](https://www.kaggle.com).
 
 ---
